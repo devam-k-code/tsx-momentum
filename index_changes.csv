@@ -1,0 +1,65 @@
+date,ticker,action,status,source
+2025-12-22,CLS,add,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251205-1480988/1480988_2025-12-05compositereview-pr.pdf
+2025-12-22,FFH,add,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251205-1480988/1480988_2025-12-05compositereview-pr.pdf
+2025-12-22,AQN,remove,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251205-1480988/1480988_2025-12-05compositereview-pr.pdf
+2025-12-22,CAR.UN,remove,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20251205-1480988/1480988_2025-12-05compositereview-pr.pdf
+2023-04-06,WSP,add,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-composite-and-s-amp-p-tsx-60-indices-820331903.html
+2023-04-06,SJR.B,remove,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-composite-and-s-amp-p-tsx-60-indices-820331903.html
+2022-12-12,BAM,add,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20221202-1458345/1458345_2022-12-02brookfielassetmanagement-pr.pdf
+2022-12-12,SNC,remove,inferred,SNC was in the 2013 list and is gone today; BAM is the only addition with no matching removal
+2022-09-19,TOU,add,confirmed,https://spglobal.com/spdji/en/documents/indexnews/announcements/20220902-1455497/1455497_2022-09-02compositereview-pr.pdf
+2022-09-19,BHC,remove,confirmed,https://spglobal.com/spdji/en/documents/indexnews/announcements/20220902-1455497/1455497_2022-09-02compositereview-pr.pdf
+2022-03-21,IFC,add,confirmed,https://spglobal.com/spdji/en/documents/indexnews/announcements/20220304-1450346/1450346_2022-03-04compositereview-pr.pdf
+2022-03-21,WEED,remove,confirmed,https://spglobal.com/spdji/en/documents/indexnews/announcements/20220304-1450346/1450346_2022-03-04compositereview-pr.pdf
+2022-02-09,H,add,confirmed,https://spglobal.com/spdji/en/documents/indexnews/announcements/20220204-1449508/1449508_2022-02-0460change-pr.pdf
+2022-02-09,KL,remove,confirmed,https://spglobal.com/spdji/en/documents/indexnews/announcements/20220204-1449508/1449508_2022-02-0460change-pr.pdf
+2021-09-20,FSV,add,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-composite-and-s-amp-p-tsx-60-indices-848205308.html
+2021-09-20,IPL,remove,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-composite-and-s-amp-p-tsx-60-indices-848205308.html
+2021-07-27,CAE,add,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210721-1422759/1422759_2021-07-2160change-pr.pdf
+2021-07-27,BPY.UN,remove,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20210721-1422759/1422759_2021-07-2160change-pr.pdf
+2020-06-22,AQN,add,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200612-1163561/1163561_2020-06-12compositereview-pr.pdf
+2020-06-22,CAR.UN,add,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200612-1163561/1163561_2020-06-12compositereview-pr.pdf
+2020-06-22,BB,remove,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200612-1163561/1163561_2020-06-12compositereview-pr.pdf
+2020-06-22,BBD.B,remove,confirmed,https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20200612-1163561/1163561_2020-06-12compositereview-pr.pdf
+2020-01-24,BPY.UN,add,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-composite-and-s-amp-p-tsx-60-indices-834691173.html
+2020-01-24,ECA,remove,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-composite-and-s-amp-p-tsx-60-indices-834691173.html
+2019-09-23,KL,add,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-60-index-828819026.html
+2019-09-23,HSE,remove,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-60-index-828819026.html
+2019-04-18,WEED,add,confirmed,https://www.newswire.ca/news-releases/canopy-growth-set-to-join-s-amp-p-tsx-60-837052048.html
+2019-04-18,G,remove,confirmed,https://www.newswire.ca/news-releases/canopy-growth-set-to-join-s-amp-p-tsx-60-837052048.html
+2019-03-18,BIP.UN,add,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-composite-index-and-s-amp-p-tsx-60-index-833755483.html
+2019-03-18,SHOP,add,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-composite-index-and-s-amp-p-tsx-60-index-833755483.html
+2019-03-18,ARX,remove,confirmed,https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-composite-index-and-s-amp-p-tsx-60-index-833755483.html
+2019-03-18,CPG,remove,inferred,two additions need two removals; I could only read ARX in the release text; open https://www.newswire.ca/news-releases/s-amp-p-dow-jones-indices-announces-changes-to-the-s-amp-p-tsx-composite-index-and-s-amp-p-tsx-60-index-833755483.html
+2018-01-02,OTEX,add,confirmed,https://www.newswire.ca/news-releases/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices-666855753.html
+2018-01-02,NTR,add,confirmed,https://www.newswire.ca/news-releases/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices-666855753.html
+2018-01-02,AGU,remove,confirmed,https://www.newswire.ca/news-releases/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices-666855753.html
+2018-01-02,POT,remove,confirmed,https://www.newswire.ca/news-releases/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices-666855753.html
+2017-06-19,WCN,add,confirmed,https://www.investcom.com/page/tsenew_2017q2.htm
+2017-06-19,CCL.B,add,confirmed,https://www.investcom.com/page/tsenew_2017q2.htm
+2017-06-19,ELD,remove,confirmed,https://www.investcom.com/page/tsenew_2017q2.htm
+2017-06-19,YRI,remove,confirmed,https://www.investcom.com/page/tsenew_2017q2.htm
+2016-02-23,EMA,add,confirmed,https://www.newswire.ca/news-releases/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices-568091041.html
+2016-02-23,COS,remove,confirmed,https://www.newswire.ca/news-releases/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices-568091041.html
+2015-09-21,DOL,add,confirmed,https://www.investcom.com/page/tsenew_2015q3.htm
+2015-09-21,TA,remove,confirmed,https://www.investcom.com/page/tsenew_2015q3.htm
+2015-07-24,CSU,add,inferred,Catamaran was bought in July 2015; CSU was in the index by Sept 2015; pairing and day not confirmed
+2015-07-24,CCT,remove,inferred,Catamaran was bought in July 2015; CSU was in the index by Sept 2015; pairing and day not confirmed
+2015-05-08,FNV,add,confirmed,https://www.investcom.com/page/tsenew_2015q2.htm
+2015-05-08,TLM,remove,confirmed,https://www.investcom.com/page/tsenew_2015q2.htm
+2014-12-22,ATD.B,add,confirmed,https://www.newswire.ca/news-releases/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices-516770451.html
+2014-12-22,IPL,add,confirmed,https://www.newswire.ca/news-releases/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices-516770451.html
+2014-12-22,ERF,remove,confirmed,https://www.newswire.ca/news-releases/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices-516770451.html
+2014-12-22,PWT,remove,confirmed,https://www.newswire.ca/news-releases/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices-516770451.html
+2014-12-15,QSR,add,inferred,Tim Hortons became part of Restaurant Brands in Dec 2014; day not confirmed
+2014-12-15,THI,remove,inferred,Tim Hortons became part of Restaurant Brands in Dec 2014; day not confirmed
+2014-03-31,PPL,add,inferred,Shoppers was bought by Loblaw (last price 2014-03-28); PPL is the addition left over; pairing not confirmed
+2014-03-31,SC,remove,inferred,Shoppers was bought by Loblaw (last price 2014-03-28); PPL is the addition left over; pairing not confirmed
+2013-09-23,GIB.A,add,confirmed,https://www.trekormetals.com/investors/news/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices/
+2013-09-23,IMG,remove,confirmed,https://www.trekormetals.com/investors/news/sp-dow-jones-indices-announces-changes-to-the-sptsx-canadian-indices/
+2013-02-28,CPG,add,inferred,Nexen was bought (last price 2013-02-27); CPG was in the index by mid-2013; pairing not confirmed
+2013-02-28,NXY,remove,inferred,Nexen was bought (last price 2013-02-27); CPG was in the index by mid-2013; pairing not confirmed
+2012-12-24,CCT,add,inferred,Inmet was in the April 2011 list and out by April 2013; Catamaran in by mid-2013; day is a guess
+2012-12-24,IMN,remove,inferred,Inmet was in the April 2011 list and out by April 2013; Catamaran in by mid-2013; day is a guess
+2011-09-19,SLW,add,confirmed,https://mondovisione.com/media-and-resources/news/standard-and-poors-announces-changes-in-the-sandptsx-canadian-indices-27-201199/
+2011-09-19,YLO,remove,confirmed,https://mondovisione.com/media-and-resources/news/standard-and-poors-announces-changes-in-the-sandptsx-canadian-indices-27-201199/

@@ -3,3 +3,4 @@ yfinance
 lxml
 requests
 matplotlib
+statsmodels

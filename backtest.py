@@ -1,49 +1,54 @@
-import pandas as pd
 import matplotlib.pyplot as plt
+import pandas as pd
 
-def pick(signal, fwd, cols, top=True):
-    r = signal[cols].rank(axis=1, pct=True)
-    chosen = r >= 0.8 if top else r <= 0.2
-    return fwd[cols][chosen].mean(axis=1)
+from strategy import run, summary
 
+SEAL = "2021-01-01"
 
-def main():
-    prices = pd.read_csv("tsx60_monthly.csv", index_col=0, parse_dates=True)
-    cross = set(pd.read_csv("cross_listed.csv")["ticker"])
+prices = pd.read_csv("tsx60_monthly.csv", index_col=0, parse_dates=True)
+members = pd.read_csv("membership.csv", index_col=0, parse_dates=True)
+us_since = pd.read_csv("cross_listed.csv", parse_dates=["us_since"]).set_index("ticker")["us_since"]
 
-    rets = prices.pct_change(fill_method=None)
-    mom = prices.shift(1) / prices.shift(12) - 1   # 12-1 momentum
-    fwd = rets.shift(-1)                           # next month's return
+# stop if the final test months ever end up in the normal price file
+if prices.index[-1] >= pd.Timestamp(SEAL):
+    raise SystemExit("tsx60_monthly.csv has sealed months in it, run main.py again")
 
-    all_cols = list(prices.columns)
-    cross_cols = [t for t in all_cols if t in cross]
-    only_cols = [t for t in all_cols if t not in cross]
+# today's 60, only used at the bottom to show what the old way got wrong
+now = members.columns[members.iloc[-1]]
 
-    res = pd.DataFrame({
-        "momentum": pick(mom, fwd, all_cols),
-        "reversal": pick(rets, fwd, all_cols, top=False),
-        "tsx60_ew": fwd[all_cols].mean(axis=1),
-        "mom_cross": pick(mom, fwd, cross_cols),
-        "mom_tsx_only": pick(mom, fwd, only_cols),
-    }).dropna()
+members = members.reindex(prices.index, fill_value=False)
+prices = prices.reindex(columns=members.columns)
 
-    growth = (1 + res).cumprod()
+# how many of the 60 members have a usable price each month
+have = (members & prices.notna())["2011-04":].sum(axis=1)
+print("members with prices:", have.groupby(have.index.year).mean().round(1).to_dict(), "\n")
 
-    print(f"{res.index[0]:%Y-%m} to {res.index[-1]:%Y-%m}, {len(res)} months")
-    print(f"cross-listed: {len(cross_cols)} stocks, tsx only: {len(only_cols)} stocks\n")
-    print(pd.DataFrame({
-        "avg_monthly": res.mean(),
-        "vol_annual": res.std() * 12 ** 0.5,
-        "max_dd": (growth / growth.cummax() - 1).min(),
-        "total": growth.iloc[-1] - 1,
-    }).round(4))
+# formation months. the last one is a month early because it earns the month after
+PERIODS = {
+    "development": ("2011-04-01", "2016-11-01"),
+    "validation": ("2016-12-01", "2020-11-01"),
+}
+SHOW = ["winners", "losers", "index_ew", "momentum", "momentum_no_skip", "reversal",
+        "momentum_cross", "momentum_tsx_only", "cross_minus_tsx"]
 
-    growth.plot(title="growth of $1, TSX 60")
-    plt.ylabel("$")
-    plt.tight_layout()
-    plt.savefig("backtest.png")
-    print("\nsaved backtest.png")
+for name, (start, end) in PERIODS.items():
+    gross, net = run(prices, members, us_since, start, end)
+    print(f"=== {name}: {len(gross)} months formed {gross.index[0]:%Y-%m} to {gross.index[-1]:%Y-%m}")
+    print("before costs")
+    print(summary(gross[SHOW]))
+    print("after costs")
+    print(summary(net[SHOW]), "\n")
 
+    # the old way: pretend today's index existed all along
+    today = members.copy()
+    today[:] = False
+    today[now] = True
+    old, _ = run(prices, today, us_since, start, end)
+    print("same momentum rule on today's 60 stocks (survivors only)")
+    print(summary(old[["winners", "losers", "index_ew", "momentum"]]), "\n")
 
-if __name__ == "__main__":
-    main()
+    if name == "development":
+        (1 + gross[["winners", "losers", "index_ew"]]).cumprod().plot(title="growth of $1, TSX 60, development period")
+        plt.ylabel("$")
+        plt.tight_layout()
+        plt.savefig("backtest.png")
